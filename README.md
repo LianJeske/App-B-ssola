@@ -1,7 +1,3 @@
-# App-Bússola
-Aplicativo Android desenvolvido em Kotlin para exibir informações de localização do dispositivo, incluindo latitude, longitude e endereço aproximado obtido a partir das coordenadas geográficas.
-
-
 # Bússola e Localização
 
 Aplicativo Android desenvolvido para exibir informações de localização do dispositivo utilizando os serviços de localização do Android.
